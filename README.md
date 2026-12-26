@@ -4,4 +4,4 @@ There's no single perfect language that has unified yet composable tooling, an e
 
 Wait...
 
-But wait, AI's here. Does that shift these trade-offs?
+AI's here. Does that shift these trade-offs?
